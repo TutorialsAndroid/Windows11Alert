@@ -4,3 +4,13 @@ dist/
 Output/
 uninstaller.spec
 Windows11Alert.spec
+build_v2.py
+Windows11Alert_Setup.iss
+Windows11Alert_V2.py
+Windows11Alert_V2.spec
+Windows11Alert_V3.0.1.zip
+Windows11Alert_V3.0.3.zip
+Windows11Alert_V3.zip
+/Windows11Alert_V3
+/Windows11Alert_V3.0.1
+/Windows11Alert_V3.0.3
